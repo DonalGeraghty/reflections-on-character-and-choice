@@ -773,6 +773,8 @@ There is no need to force a cheerful response to a serious concern or correct an
 
 The aim is not to insist that the world is good, but to see it more completely. What is wrong deserves honest attention; what is good deserves not to be forgotten.
 
+> Speak not of what was lacking, but of what you have built.
+
 ### 5. Take time before responding
 
 > A question does not always require an immediate answer.
