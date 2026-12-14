@@ -4,6 +4,11 @@ export const thoughtId = (title) => title.toLowerCase().replace(/[^\w\s-]/g, '')
 
 const entries = [
   [
+    "The great, unceasing disco of the mind",
+    "Awareness of spontaneous thoughts and freedom of judgement",
+    "Mistaking awareness for a need to suppress every thought"
+  ],
+  [
     "Value the life that is here",
     "Appreciation for the present without abandoning growth",
     "Mistaking acceptance for resignation or ignoring what can be improved"

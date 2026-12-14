@@ -93,6 +93,7 @@ On the interactive website, the **Thought Cabinet** invites a second reading of 
   - [7. Do not live in the minds of others](#7-do-not-live-in-the-minds-of-others)
   - [8. Above the clouds](#8-above-the-clouds)
   - [9. Value the life that is here](#9-value-the-life-that-is-here)
+  - [10. The great, unceasing disco of the mind](#10-the-great-unceasing-disco-of-the-mind)
 - [Change and Learning](#change-and-learning)
   - [1. Make room for a new beginning](#1-make-room-for-a-new-beginning)
   - [2. Not everything that leaves is a loss](#2-not-everything-that-leaves-is-a-loss)
@@ -555,6 +556,21 @@ We cannot remain above every difficulty. Some storms must be entered, responsibi
 Acceptance is not resignation. Life need not be perfect to contain something worth appreciating, protecting and building upon. There is room to work towards a better future without treating the present as though it has no value.
 
 Do not let the life that might have been diminish the life that is here.
+
+
+### 10. The great, unceasing disco of the mind
+
+> Thoughts, baby. A million little lights in the dark. You're one fine instrument, brother…
+>
+> The great, unceasing disco of the mind.
+
+— Ancient Reptilian Brain, *Disco Elysium* ([dialogue transcript](https://andy.lgbt/disco/transcript?conversation=1203); excerpts from the same conversation)
+
+The mind is rarely still. Memories, sensations, desires and imagined possibilities arise, often without any deliberate invitation. The world leaves something of itself in the mind through every experience.
+
+There is a distinction between the thoughts that arise and the attention and judgement that follow. A thought can be noticed without being accepted as truth or followed into action. Even amid the ceaseless movement of the mind, there is room for deliberate choice.
+
+There is no need to silence the music in order to choose how to move.
 
 ---
 

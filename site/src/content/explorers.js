@@ -7,6 +7,10 @@ const reveal = (title, prompt, label, text) => ({ type: 'reveal', title, prompt,
 const choices = (title, prompt, ...items) => ({ type: 'choices', title, prompt, items });
 
 export const explorerDefinitions = {
+  'judgement-and-inner-freedom/10-the-great-unceasing-disco-of-the-mind': reveal(
+    'Notice the movement of the mind', 'Consider a thought that appeared without deliberate invitation.',
+    'What remains a choice?', 'Notice the thought without treating it as a fact or instruction. Decide whether it deserves attention or action.'),
+
   'judgement-and-inner-freedom/9-value-the-life-that-is-here': reveal(
     'Notice what remains', 'Consider something worthwhile in the present that an imagined better life might obscure.',
     'What is worth caring for now?', 'Recognise what is already valuable and choose one way to appreciate, protect or build upon it. Improvement need not begin with contempt for the present.'),
