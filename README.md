@@ -92,6 +92,7 @@ On the interactive website, the **Thought Cabinet** invites a second reading of 
   - [6. Meet this moment with reason and good character](#6-meet-this-moment-with-reason-and-good-character)
   - [7. Do not live in the minds of others](#7-do-not-live-in-the-minds-of-others)
   - [8. Above the clouds](#8-above-the-clouds)
+  - [9. Value the life that is here](#9-value-the-life-that-is-here)
 - [Change and Learning](#change-and-learning)
   - [1. Make room for a new beginning](#1-make-room-for-a-new-beginning)
   - [2. Not everything that leaves is a loss](#2-not-everything-that-leaves-is-a-loss)
@@ -543,6 +544,17 @@ The bird does not command the clouds to part or the rain to cease. It simply ris
 We cannot remain above every difficulty. Some storms must be entered, responsibilities met and hardships endured. But even then, we need not surrender our judgement or allow circumstances to determine the condition of our minds.
 
 **We cannot always choose the weather, but we can learn when to rise above it.**
+
+
+### 9. Value the life that is here
+
+> This is all you have, but it's still something.
+
+— Volition, *Disco Elysium* ([source](https://discoelysium.wiki.gg/wiki/Volition))
+
+Acceptance is not resignation. Life need not be perfect to contain something worth appreciating, protecting and building upon. There is room to work towards a better future without treating the present as though it has no value.
+
+Do not let the life that might have been diminish the life that is here.
 
 ---
 
