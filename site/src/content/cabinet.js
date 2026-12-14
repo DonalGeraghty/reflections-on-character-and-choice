@@ -4,6 +4,11 @@ export const thoughtId = (title) => title.toLowerCase().replace(/[^\w\s-]/g, '')
 
 const entries = [
   [
+    "Value the life that is here",
+    "Appreciation for the present without abandoning growth",
+    "Mistaking acceptance for resignation or ignoring what can be improved"
+  ],
+  [
     "Let kindness be the baseline",
     "Goodwill as a practised starting disposition",
     "Mistaking kindness for compliance or abandoning necessary boundaries"

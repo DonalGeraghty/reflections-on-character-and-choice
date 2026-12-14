@@ -7,6 +7,10 @@ const reveal = (title, prompt, label, text) => ({ type: 'reveal', title, prompt,
 const choices = (title, prompt, ...items) => ({ type: 'choices', title, prompt, items });
 
 export const explorerDefinitions = {
+  'judgement-and-inner-freedom/9-value-the-life-that-is-here': reveal(
+    'Notice what remains', 'Consider something worthwhile in the present that an imagined better life might obscure.',
+    'What is worth caring for now?', 'Recognise what is already valuable and choose one way to appreciate, protect or build upon it. Improvement need not begin with contempt for the present.'),
+
   'character-and-relationships/9-let-kindness-be-the-baseline': reveal(
     'Begin with goodwill', 'Consider the disposition you bring to an ordinary encounter before the other person has done anything to earn it.',
     'What would kindness as a baseline look like?', 'Offer patience and consideration first, while remaining willing to set a clear boundary. Kindness can be a practised default without becoming naivety.'),

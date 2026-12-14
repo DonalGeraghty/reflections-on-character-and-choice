@@ -66,3 +66,7 @@ This repository is a personal, evolving guide to living well, built from the aut
 - Keep the Table of Contents at the start of `README.md` updated in the same edit whenever a chapter or reflection is added, removed, renamed, reordered or renumbered. Include every chapter and its reflections in manuscript order, with reflections nested beneath their chapter. Match their heading text and verify that each Markdown anchor points to the correct heading.
 - Keep chapter links in `README.md` and internal cross-references accurate when headings change. Food and Nutrition and Exercise remain separate chapters within the manuscript. Reflection links should use their full descriptive heading anchors, since reflection numbers repeat across chapters.
 - Keep these instructions aligned with the author's later preferences. The latest agreed voice is impersonal and reflective; earlier experiments with first-person reminders and third-person narration were superseded.
+
+## Website integration for manuscript changes
+
+- When adding, renaming or removing a reflection, update its Thought Cabinet entry in `site/src/content/cabinet.js` and reading aid in `site/src/content/explorers.js` in the same commit. Check stable routes, the table of contents and smoke-test expectations. Run `npm run build` and `npm run smoke` from `site/` when possible; otherwise check the resulting GitHub Actions run. Never assume a successful manuscript conversion means the site deployed.
