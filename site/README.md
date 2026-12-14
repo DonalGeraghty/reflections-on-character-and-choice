@@ -12,7 +12,7 @@ renders a generated copy of it:
   as structured data).
 - After editing the manuscript, run `npm run convert` and commit the updated
   `content.js` so the site stays in step.
-- Starting the dev server, building, or running smoke checks also regenerates
+- Starting the dev server or building also regenerates
   content automatically. Restart the dev server after manuscript edits.
 - The deploy workflow regenerates content from `README.md` on every push, so
   what is published always matches the manuscript.
@@ -25,7 +25,6 @@ renders a generated copy of it:
 | `npm run convert` | Regenerate `src/content/content.js` from `../README.md` |
 | `npm run dev` | Local dev server with hot reload |
 | `npm run build` | Production build into `dist/` |
-| `npm run smoke` | Render every page server-side and check expected content |
 | `npm run preview` | Serve the production build locally |
 
 Conversion validates manuscript links, contents entries, reflection numbering,

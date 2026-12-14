@@ -9,8 +9,6 @@
     "convert": "node scripts/convert-content.mjs",
     "prebuild": "npm run convert",
     "build": "vite build",
-    "presmoke": "npm run convert",
-    "smoke": "node scripts/smoke.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

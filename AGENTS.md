@@ -69,4 +69,4 @@ This repository is a personal, evolving guide to living well, built from the aut
 
 ## Website integration for manuscript changes
 
-- When adding, renaming or removing a reflection, update its Thought Cabinet entry in `site/src/content/cabinet.js` and reading aid in `site/src/content/explorers.js` in the same commit. Check stable routes, the table of contents and smoke-test expectations. Run `npm run build` and `npm run smoke` from `site/` when possible; otherwise check the resulting GitHub Actions run. Never assume a successful manuscript conversion means the site deployed.
+- When adding, renaming or removing a reflection, update its Thought Cabinet entry in `site/src/content/cabinet.js` and reading aid in `site/src/content/explorers.js` in the same commit. Keep stable routes and the table of contents accurate. This is a personal book repository, not a software product: do not introduce automated tests or require testing for editorial changes. The website workflow only builds and deploys the reading site.
