@@ -1186,7 +1186,7 @@ Calorie figures remain estimates. Care and consistency can still make the accoun
 
 ### 7. Decide meals while the mind is relaxed
 
-> Decide in calm what can be followed in haste.
+> There is a small kindness in leaving a little light for your future self.
 
 Make the decisions about food while the mind is relaxed. Choose the meals, settle the portions and buy what is needed before dinner becomes an immediate concern. Prepare ahead where possible. When the evening arrives, the food should be there and the decision already made.
 
