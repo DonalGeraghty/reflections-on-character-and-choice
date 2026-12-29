@@ -322,6 +322,8 @@ Begin before the whole picture feels within reach. Review progress through the d
 
 Important decisions are easier to consider when hunger, tiredness and immediate pressure are not demanding attention. A calm moment allows room to weigh what matters beyond the next hour. The same choice may feel quite different late in the day, when the easiest option has become the most appealing.
 
+Before the day begins, consider what deserves attention and what might compromise judgement later. Decide what can be prepared now, and give some thought to how the day's responsibilities ought to be met: with patience, honesty or care, as the occasion requires.
+
 Use the clearer moments to settle what can reasonably be decided in advance. Choose meals before hunger arrives, arrange exercise before motivation is tested and make space for sleep before the evening runs away. An earlier decision can reduce the burden of deciding again when circumstances are less favourable.
 
 Preparation is a way for a more rested, considered mind to help its future self. A plan does not need to be fought over afresh at every difficult moment. The useful choice has already been considered, and the next step can be made simple.
@@ -342,7 +344,9 @@ In the morning, consider what deserves attention, what can be prepared in advanc
 
 During the day, pause when possible. Notice whether actions still serve the intention or whether urgency, habit or emotion has taken over. A pause need not be lengthy to allow a more deliberate next step.
 
-In the evening, look back without turning the day into a trial. What went well? Where did judgement or behaviour fall short? What can be learned, repaired or done differently? The purpose is understanding rather than self-reproach. Notice what was good as readily as what needs improvement.
+In the evening, look back without turning the day into a trial. Where was sound judgement exercised? Where did a temporary feeling determine an action? What deserves acknowledgement or repair? Notice what was good as readily as what needs improvement.
+
+An honest account of the day need not be a long one. Consider the circumstances of a difficult moment, the decision made within them and what might support a better response another time. Where something can be put right, give the repair its place. The purpose is understanding rather than self-reproach.
 
 A reflection earns its value when it changes how the next day is approached. Carry forward one useful lesson and allow the rest of the day to end.
 
@@ -464,7 +468,11 @@ A remark is made, a message goes unanswered or a plan changes. An explanation ca
 
 Describe the event plainly. A reply has not arrived. The reason may still be unknown. A short answer was given. Its tone may have been misunderstood. Keeping the description close to the facts leaves room for information that the first impression did not include.
 
-The first feeling may arrive without invitation. Allow it to be noticed while its interpretation remains open to examination. What was observed directly? What has been assumed? Would another reasonable explanation fit the same facts? A useful pause can be brief and still change the response that follows.
+The first feeling may arrive without invitation. Allow it to be noticed while its interpretation remains open to examination. Hunger, fatigue, excitement, pressure or desire may also be shaping the judgement. Notice these influences without treating the feeling itself as a failure.
+
+Distinguish a decision that needs to be made now from one that merely feels urgent. What was observed directly? What has been assumed? Would another reasonable explanation fit the same facts? Consider what advice would seem reasonable if the same difficulty belonged to someone else.
+
+Before responding, consider what conduct would remain worthy of respect afterwards. A useful pause can be brief and still change the response that follows.
 
 Where clarification is possible, seek it. Ask what was meant, check a detail or allow time for a fuller account. Where action cannot wait, make the best decision available while recognising what remains uncertain. A judgement can be provisional and still support a necessary response.
 
