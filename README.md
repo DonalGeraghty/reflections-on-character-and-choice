@@ -2,7 +2,7 @@
 
 *Reflections on character, choice, and the daily practice of living well.*
 
-**[Read the interactive website](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site/)** · **[Open the Thought Cabinet](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site/#/cabinet)**
+**[Read the interactive website](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site/)**
 
 > [!TIP]
 > **Read slowly. Practise deliberately.** These are reminders to return to, not rules to complete.
@@ -58,8 +58,6 @@ These principles give the reflections a shared direction, while leaving each exp
 **Life is finite → Choose a direction → Build habits → Judge clearly → Learn from change → Act with character → Live with enough → Sustain the body → Rest and begin again.**
 
 The chapters follow this path, while each reflection remains a reminder that can be read on its own.
-
-On the interactive website, the **Thought Cabinet** invites a second reading of each idea: what it may cultivate, what happens when it is carried too far, and whether it deserves a place among the thoughts you return to.
 
 ---
 
