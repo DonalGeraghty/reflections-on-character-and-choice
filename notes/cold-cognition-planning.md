@@ -1,6 +1,6 @@
-# Deferred planning: rational self-governance and contextual reading
+# Reflections: contextual reading and deferred philosophy
 
-Status: the ChatGPT website was explicitly approved and built on 2026-12-29. Deferred philosophical topics remain exploratory and are not approved manuscript changes.
+Status: the private ChatGPT Site is published; GitHub Pages is disabled. This note contains the implemented contextual index, design decisions and remaining tasks. Deferred philosophical topics remain exploratory and are not approved manuscript changes.
 Recorded 2026-12-29. Companion to README.md.
 
 ## Purpose
@@ -15,7 +15,7 @@ Three stages: prepare before difficulty; govern judgement during it; reflect aft
 
 An interactive book, not a productivity application or AI assistant. GitHub README.md is the sole manuscript. A second contextual index helps a reader find an existing passage when it is needed.
 
-- Completely stateless: no accounts, database, persistent preferences, histories, stored journal entries, scores, streaks or analytics.
+- Completely stateless application: no custom accounts, database, persistent preferences, histories, stored journal entries, scores, streaks or analytics. Private access uses the ChatGPT hosting platform's owner sign-in.
 - No LLM. Curated mappings and simple rule-based selection; multiple passages may match a situation. Rotate or choose another passage without persistent history.
 - Mobile-first, quiet, timeless typography, restrained visual frameworks; no dashboards or clutter.
 - Main experience: choose a situation, retrieve a relevant reflection quickly (ideally two taps), show its existing opening reminder and a way to read its full passage or another perspective.
@@ -23,9 +23,9 @@ An interactive book, not a productivity application or AI assistant. GitHub READ
 - Preserve full manuscript reading and the existing Thought Cabinet for deeper study.
 - No new manuscript reflections or significant site changes until explicitly requested. The author wants to measure twice, write once.
 
-## Proposed contextual index (71 existing numbered reflections)
+## Contextual index (71 existing numbered reflections)
 
-These are proposed primary associations checked against README.md on 2026-12-29 (blob ccebf008114edb1863ca559350e1c0cbf0e32ba9). Each reflection is represented once as a primary association; secondary links are encouraged where genuinely relevant. Preserve titles and stable manuscript anchors. Validate against the latest README before implementation. This index is planning material, not the book.
+These primary associations were checked and incorporated into the first Site version on 2026-12-29. Each reflection is represented once below; the Site also has selected secondary associations. Preserve stable manuscript titles and anchors and review the mapping if reflections change. This note is a human-readable reference and handoff, not the live application index or the manuscript.
 
 ### Judgement (14)
 
@@ -83,18 +83,17 @@ Discuss these individually with the author. Check related passages first; extend
 
 Do not turn this into a doctrine of emotion suppression, forced restraint or rigid adherence to earlier plans. Distinguish philosophical proposals from empirical claims and verify attributed quotes and psychological or neuroscience claims before publication.
 
-## Deferred agent work
+## Implementation checklist
 
-- [ ] Review and refine situational labels with the author; avoid wording that assumes the correct action.
-- [ ] Confirm primary mappings, add secondary mappings (e.g. Make decisions in moments of clarity also fits emotional responses, food and financial choices), and check there are no missing or stale titles.
-- [ ] Decide final navigation and morning/evening reading formats.
-- [ ] Review existing GitHub Pages implementation and Thought Cabinet (site/src/content/cabinet.js and explorers.js); preserve useful existing features.
-- [ ] Establish a verified GitHub-to-ChatGPT Site synchronisation strategy without duplicating manuscript maintenance. A separate ChatGPT Site was not found when checked on 2026-12-29.
-- [ ] Set visual identity and review a mobile-first prototype before building.
-- [ ] Implement and verify the stateless site only after instruction from the author. Preserve manuscript and existing published GitHub site.
+- [x] Define six situational categories and initial mapping of all 71 reflections.
+- [x] Agree on stateless architecture, navigation, Quick/Guided Pause, morning and evening readings, full manuscript and Thought Cabinet.
+- [x] Select visual direction and create the ten original Interior Landscape paintings.
+- [x] Migrate manuscript reading aids and publish the private ChatGPT Site.
+- [x] Remove obsolete GitHub Pages source and workflow; disable GitHub Pages separately.
+- [x] Validate the full manuscript, all 71 primary mappings and Thought Cabinet entries against the bundled content.
+- [ ] Verify the signed-in desktop and mobile reading experience, navigation, live GitHub retrieval and bundled fallback.
+- [ ] Refine situational wording and secondary associations if the author requests it; keep the index current when new reflections are added.
 - [ ] Discuss deferred philosophical topics before adding any prose to README.md.
-
-This note is an agent handoff. The manuscript remains unchanged.
 
 ## Implementation decision (2026-12-29)
 
