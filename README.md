@@ -2,7 +2,7 @@
 
 *Reflections on character, choice, and the daily practice of living well.*
 
-**[Read the interactive website](https://donalgeraghty.github.io/reflections-on-character-and-choice/)** · **[Open the Thought Cabinet](https://donalgeraghty.github.io/reflections-on-character-and-choice/#/cabinet)**
+**[Read the interactive website](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site/)** · **[Open the Thought Cabinet](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site/#/cabinet)**
 
 > [!TIP]
 > **Read slowly. Practise deliberately.** These are reminders to return to, not rules to complete.
@@ -686,7 +686,7 @@ There are people, places and periods of life we may wish to experience again. Me
 
 In the Irish legend of Oisín and Tír na nÓg, Oisín returns to Ireland after centuries away, only to discover that everyone and everything he once knew has passed. Even in a land of eternal youth, he could not prevent the world he loved from changing.
 
-![Oisín and Niamh on a white horse overlooking the distant shores of Tír na nÓg, in a classical Irish illustrated-book style.](site/public/images/illustrations/oisin-tir-na-nog.svg)
+![Oisín and Niamh on a white horse overlooking the distant shores of Tír na nÓg, in a classical Irish illustrated-book style.](assets/illustrations/oisin-tir-na-nog.svg)
 
 *Oisín and Niamh look towards Tír na nÓg, the land of eternal youth.*
 

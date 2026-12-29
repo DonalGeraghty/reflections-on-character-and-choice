@@ -67,6 +67,9 @@ This repository is a personal, evolving guide to living well, built from the aut
 - Keep chapter links in `README.md` and internal cross-references accurate when headings change. Food and Nutrition and Exercise remain separate chapters within the manuscript. Reflection links should use their full descriptive heading anchors, since reflection numbers repeat across chapters.
 - Keep these instructions aligned with the author's later preferences. The latest agreed voice is impersonal and reflective; earlier experiments with first-person reminders and third-person narration were superseded.
 
-## Website integration for manuscript changes
+## ChatGPT Site integration for manuscript changes
 
-- When adding, renaming or removing a reflection, update its Thought Cabinet entry in `site/src/content/cabinet.js` and reading aid in `site/src/content/explorers.js` in the same commit. Keep stable routes and the table of contents accurate. This is a personal book repository, not a software product: do not introduce automated tests or require testing for editorial changes. The website workflow only builds and deploys the reading site.
+- README.md remains the sole authoritative manuscript. The reading Site is hosted privately on ChatGPT at https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site. The former GitHub Pages website and its build workflow have been retired; do not recreate or deploy them.
+- The ChatGPT reader retrieves the current public README.md from GitHub with a bundled fallback. After adding, renaming or removing a reflection, review its situational associations, Thought Cabinet entry and reading aid in the ChatGPT Site. Maintain the contextual planning index in `notes/cold-cognition-planning.md`. Do not duplicate the manuscript or edit generated fallback content by hand.
+- Preserve manuscript artwork in `assets/illustrations/`. The website has a separate original artwork collection managed in its own Site source. Keep manuscript links stable.
+- For a manuscript-only edit, no website build is required; confirm that the revised manuscript remains structurally valid. Site changes are made only when requested.

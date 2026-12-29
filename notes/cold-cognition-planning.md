@@ -1,6 +1,6 @@
 # Deferred planning: rational self-governance and contextual reading
 
-Status: planning only; not manuscript material and not approval to implement or rewrite the book.
+Status: the ChatGPT website was explicitly approved and built on 2026-12-29. Deferred philosophical topics remain exploratory and are not approved manuscript changes.
 Recorded 2026-12-29. Companion to README.md.
 
 ## Purpose
@@ -21,7 +21,7 @@ An interactive book, not a productivity application or AI assistant. GitHub READ
 - Main experience: choose a situation, retrieve a relevant reflection quickly (ideally two taps), show its existing opening reminder and a way to read its full passage or another perspective.
 - Morning and evening practices are guided readings and mental exercises, not forms to complete.
 - Preserve full manuscript reading and the existing Thought Cabinet for deeper study.
-- No manuscript edits, new reflections, new site or deployment until explicitly requested. The author wants to measure twice, write once.
+- No new manuscript reflections or significant site changes until explicitly requested. The author wants to measure twice, write once.
 
 ## Proposed contextual index (71 existing numbered reflections)
 
@@ -95,3 +95,12 @@ Do not turn this into a doctrine of emotion suppression, forced restraint or rig
 - [ ] Discuss deferred philosophical topics before adding any prose to README.md.
 
 This note is an agent handoff. The manuscript remains unchanged.
+
+## Implementation decision (2026-12-29)
+
+- Private ChatGPT Site: https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site.
+- Site ID: `appgprj_6b33eee296708191867f3963e9f73c35`.
+- Existing GitHub Pages source/build workflow removed in favour of ChatGPT hosting; the repository retains the manuscript and its literary illustration.
+- Stateless interactive book with Pause (quick/guided five questions), six situational categories, morning preparation, evening examination, full book, and Thought Cabinet/reading aids. Original artwork: The Interior Landscape, ten paintings. Motto: Prepare with intention. Act with reason. Reflect with honesty.
+- Manuscript retrieval: fetch current public README.md from GitHub, validate its structure, and fall back to the bundled manuscript if retrieval or validation fails. New entries are readable from the manuscript; manually curate new situational associations and Thought Cabinet content when requested.
+- Live browser verification requires owner sign-in; deployment and content validation succeeded. GitHub Pages settings may need separate unpublishing in addition to workflow removal.
