@@ -20,7 +20,7 @@ An interactive book, not a productivity application or AI assistant. GitHub READ
 - Mobile-first, quiet, timeless typography, restrained visual frameworks; no dashboards or clutter.
 - Main experience: choose a situation, retrieve a relevant reflection quickly (ideally two taps), show its existing opening reminder and a way to read its full passage or another perspective.
 - Morning and evening practices are guided readings and mental exercises, not forms to complete.
-- Preserve full manuscript reading and the existing Thought Cabinet for deeper study.
+- Preserve full manuscript reading and the focused reading aids for deeper study. The Thought Cabinet was retired at the author's request on 2026-12-29; do not restore it without explicit approval.
 - No new manuscript reflections or significant site changes until explicitly requested. The author wants to measure twice, write once.
 
 ## Contextual index (71 existing numbered reflections)
@@ -100,6 +100,6 @@ Do not turn this into a doctrine of emotion suppression, forced restraint or rig
 - Private ChatGPT Site: https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site.
 - Site ID: `appgprj_6b33eee296708191867f3963e9f73c35`.
 - Existing GitHub Pages source/build workflow removed in favour of ChatGPT hosting; the repository retains the manuscript and its literary illustration.
-- Stateless interactive book with Pause (quick/guided five questions), six situational categories, morning preparation, evening examination, full book, and Thought Cabinet/reading aids. Original artwork: The Interior Landscape, ten paintings. Motto: Prepare with intention. Act with reason. Reflect with honesty.
-- Manuscript retrieval: fetch current public README.md from GitHub, validate its structure, and fall back to the bundled manuscript if retrieval or validation fails. New entries are readable from the manuscript; manually curate new situational associations and Thought Cabinet content when requested.
+- Stateless interactive book with Pause (quick/guided five questions), six situational categories, morning preparation, evening examination, full book, and focused reading aids. The Thought Cabinet was removed after the initial release at the author's request. Original artwork: The Interior Landscape, ten paintings. Motto: Prepare with intention. Act with reason. Reflect with honesty.
+- Manuscript retrieval: fetch current public README.md from GitHub, validate its structure, and fall back to the bundled manuscript if retrieval or validation fails. New entries are readable from the manuscript; synchronize the bundled fallback and relevant situational associations as directed by AGENTS.md.
 - Live browser verification requires owner sign-in; deployment and content validation succeeded. GitHub Pages hosting was separately disabled on 2026-12-29 in the repository settings (publishing branch set to None; GitHub confirmed Pages is disabled).
