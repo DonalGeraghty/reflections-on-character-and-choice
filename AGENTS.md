@@ -7,7 +7,7 @@ A personal, evolving book inspired by Marcus Aurelius's *Meditations*: observati
 - Treat conversations as exploration unless the author explicitly asks to add, revise or save material. Develop an idea collaboratively before polishing it.
 - `README.md` is the sole authoritative manuscript. Do not duplicate it in another book or chapter file.
 - Read related passages before making changes. Extend an existing reflection when the idea fits; create a new one only when it serves a distinct purpose.
-- Keep deferred topics and historical decisions in [notes/cold-cognition-planning.md](notes/cold-cognition-planning.md). A proposed topic is not approval to write it.
+- Keep exploratory and deferred topics in [ideas.md](ideas.md). A proposed topic is not approval to write it.
 - Preserve the author's meaning, experience and degree of certainty. Do not invent personal memories, outcomes, motives, routines or beliefs. Ask when uncertain about meaning.
 - Verify attributed book, game and philosophical quotations and material psychological, neuroscience or health claims. Distinguish original writing from quotations and personal observations from general factual claims.
 
@@ -22,12 +22,13 @@ A personal, evolving book inspired by Marcus Aurelius's *Meditations*: observati
 - Open every chapter and numbered reflection with one short, memorable blockquote on its own line, with blank lines around it. Preserve suitable existing phrases; do not repeat them verbatim in subsequent prose.
 - Keep the six Guiding Principles unless the author approves a considered change. They orient the reader, rather than replace individual reflections.
 - Update the contents, anchors and cross-references whenever a heading is added, removed, moved, renamed or renumbered. Preserve stable titles where possible.
-- Keep visual elements restrained, purposeful and readable on mobile and in both light and dark mode. Use descriptive alt text for illustrations; the book's current artwork is managed in the Site. Never invent personal scenes for illustration.
+- Keep visual elements restrained, purposeful and readable on mobile and in both light and dark mode. Use descriptive alt text for illustrations; the book's artwork is versioned in `website/dist/assets/`. Never invent personal scenes for illustration.
 
 ## Repository and reader
 
-- GitHub contains only the manuscript, agent instructions and planning notes. GitHub Pages was disabled on 2026-12-29; do not recreate its build, package files or deployment workflow.
-- [Reflections](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site) is the sole hosted reading experience (ChatGPT Site project ID `appgprj_6b33eee296708191867f3963e9f73c35`). Its application code and artwork are managed separately in Sites, not in this repository.
+- GitHub contains the manuscript, instructions, deferred ideas, and the complete versioned website source under `website/`. GitHub Pages is disabled; do not re-enable it or add a GitHub Pages deployment workflow.
+- [Reflections](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site) is the sole hosted reading experience (ChatGPT Site project ID `appgprj_6b33eee296708191867f3963e9f73c35`). The production Site has a separate source repository; `website/` in GitHub is the canonical versioned copy of its deployable source, including artwork and hosting manifest. Keep both trees identical for approved changes. GitHub commits do not automatically deploy the Site. Never store Site credentials in GitHub.
+- To preview the static reader locally, run `python3 -m http.server 8000 --directory website/dist` from the repository root and open `http://localhost:8000`. No build or dependencies are required.
 - Preserve the private audience, URL, icon, established artwork and stateless design. It is an illustrated book, not a productivity app or AI assistant; no custom accounts, database, saved journals, reading history, streaks, analytics or LLM integration.
 - The homepage is the illustrated contents: compact title, motto, Guiding Principles and nine chapter entrances. Chapters open their reflection galleries; each full reflection has a small portrait and simple back/previous/next navigation.
 - Motto: **Prepare with intention. Act with reason. Reflect with honesty.**
@@ -37,14 +38,16 @@ A personal, evolving book inspired by Marcus Aurelius's *Meditations*: observati
 
 ## Required manuscript and Site synchronization
 
-For every explicitly approved reflection addition, revision, move, rename or removal, complete both updates in the same task. Standing approval covers this scoped synchronization and publication of the existing private Site; other Site changes, audience changes, tracking and scope expansion require explicit approval. Exploration and planning-only edits do not trigger publication.
+For every explicitly approved reflection addition, revision, move, rename or removal, complete the manuscript, GitHub website source and published Site updates in the same task. Standing approval covers this scoped synchronization and publication of the existing private Site; other Site changes, audience changes, tracking and scope expansion require explicit approval. Exploration and planning-only edits do not trigger publication.
 
 1. Edit and commit `README.md`. Validate reflection numbering, opening phrases, internal links and contents; use the exact committed revision for the Site. No GitHub website build or automated test suite is needed.
-2. Open the existing Site through its supported source workflow. Regenerate `dist/content.js` from that committed README using `parseManuscript` in `dist/parse.js`, serializing the result as its default export. Never hand-edit the generated fallback. Runtime GitHub retrieval is not a substitute for synchronization; production owner-signed-in retrieval has not yet been verified.
+2. Open the existing Site through its supported source workflow and compare its tracked source with `website/` before editing. Reconcile any unexpected differences instead of overwriting them. Regenerate `website/dist/content.js` from the committed README using `parseManuscript` in `website/dist/parse.js`, serializing the result as its default export. Never hand-edit the generated fallback. Runtime GitHub retrieval is not a substitute for synchronization; production owner-signed-in retrieval has not yet been verified. All remaining `dist/` paths below are relative to `website/` in GitHub or the root of the Site checkout.
 3. Review affected legacy deep links (`dist/categories.js`), title/route references and Guiding Principles links. Maintain existing routes and update affected mappings; do not create new associations just to populate retired features.
 4. Maintain `dist/reflection-art.js`: every reflection needs one unique, existing portrait painting. Keep the existing painting on text edits; rekey and move assets when routes change; remove orphaned assets only when a reflection is removed. New reflections require original artwork; if generation is temporarily unavailable, report it as pending and finish when possible. Never permanently substitute repeated chapter art.
-5. Validate regenerated content, affected navigation and legacy links, artwork uniqueness and existence, gallery links and responsive presentation. Publish the same private Site and verify deployment and, when possible, the changed reflection in the hosted reader.
-6. Report the manuscript commit/passage, Site outcome and any verification limits. If Site access or deployment is unavailable, save the approved manuscript edit and explicitly report synchronization as pending; resume when access returns.
+5. Validate regenerated content, affected navigation and legacy links, artwork uniqueness and existence, gallery links and responsive presentation. Commit the complete updated `website/` source to GitHub and synchronize its tracked files into the existing Site checkout through the supported workflow, including deletions. Confirm their tracked file contents match before publishing the same private Site. Verify deployment and, when possible, the changed reflection in the hosted reader.
+6. Report the manuscript commit/passage, website source commit, Site outcome and any verification limits. If Site access or deployment is unavailable, save the approved manuscript edit and explicitly report synchronization as pending; resume when access returns.
+
+For approved website-only changes, follow the same compare, edit, validate, commit, synchronize and publish process, without changing the manuscript unless needed. Preserve the hosting manifest and existing private Site identity.
 
 ## Illustration direction
 
