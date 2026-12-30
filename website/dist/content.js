@@ -583,23 +583,27 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "Prepare for obstacles while there is time to think clearly. A plan deserves consideration under less favourable conditions: a late finish, an interrupted routine, an unavailable resource or a day with little energy. These possibilities belong in the planning, especially when they have disrupted the same intention before."
+              "text": "A plan is often made in more favourable circumstances than those in which it must be carried out. There is time to think, the mind is clear, and the hours ahead seem plentiful. The day itself may offer something different."
             },
             {
               "type": "p",
-              "text": "Give a likely obstacle a specific response. If the usual time becomes unavailable, when can the task happen? If the full commitment is out of reach, what smaller version remains worthwhile? If a meal cannot be prepared as planned, what is already available in its place? Settle enough of the response that difficulty does not require a new plan from the beginning."
+              "text": "There is value in preparing for the difficulties that have become familiar. An hour lost to an unexpected demand may be found elsewhere in the day. When there is little energy for the effort originally intended, a smaller effort may still be worthwhile. It is easier to consider these alternatives while there is time to spare."
             },
             {
               "type": "p",
-              "text": "A healthy frozen meal kept ready in the freezer is a simple example. If the day runs late or there is no time to cook, dinner is still available. The alternative was chosen during a calm moment, so a disrupted evening needs only a meal to be heated. Preparing for the obstacle makes it easier to keep the intention when the original plan falls through."
+              "text": "Some evenings arrive with little of the energy the morning promised. A good meal set aside in advance is a modest act of foresight. A little of the morning's clarity has been preserved for the hours in which it may be absent."
             },
             {
               "type": "p",
-              "text": "Some interruptions call for a pause. Illness, urgent responsibilities and circumstances beyond control may change what is reasonable. A useful plan includes a way to resume once there is room to continue. One disrupted day need not determine the days that follow."
+              "text": "Not every obstacle needs to be overcome. Illness, exhaustion and the needs of others may call for a pause rather than another exertion. What matters then is leaving room to begin again, without asking one difficult day to account for all the days that follow."
             },
             {
               "type": "p",
-              "text": "Preparation has limits; every difficulty cannot be foreseen. Begin with the obstacles that are familiar or likely, and learn from those that arrive unexpectedly. Each interruption can reveal something the plan needs to accommodate."
+              "text": "The unexpected will never disappear from life. But the difficulties already encountered need not be strangers when they return."
+            },
+            {
+              "type": "p",
+              "text": "A plan need not remain unchanged for the intention behind it to endure."
             }
           ]
         }
