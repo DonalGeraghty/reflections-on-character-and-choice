@@ -1,12 +1,13 @@
-import fallback from './content.js?v=strength-1';
+import * as manuscript from './content.js?v=3a425c0';
 import reflectionPaintings from './reflection-art.js?v=strength-1';
 import principlePaintings from './principle-art.js';
 import categories from './categories.js?v=strength-1';
 import {parseManuscript} from './parse.js?v=quote-1';
 const app=document.querySelector('#app');
-let book=fallback;
+let book=manuscript.default;
 const github='https://github.com/DonalGeraghty/reflections-on-character-and-choice';
-const raw='https://raw.githubusercontent.com/DonalGeraghty/reflections-on-character-and-choice/main/README.md';
+// An edition under review can be ahead of main. Fetch the same text as the bundle.
+const raw=`https://raw.githubusercontent.com/DonalGeraghty/reflections-on-character-and-choice/${manuscript.revision || 'main'}/README.md`;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=x=>x.toLowerCase().replace(/[^\w\s-]/g,'').replace(/\s+/g,'-').trim();
 const all=()=>book.chapters.flatMap(ch=>ch.reflections.map(r=>({...r,chapter:ch})));
