@@ -1,4 +1,4 @@
-import * as manuscript from './content.js?v=3a425c0';
+import * as manuscript from './content.js?v=b36abbf';
 import reflectionPaintings from './reflection-art.js?v=strength-1';
 import principlePaintings from './principle-art.js';
 import categories from './categories.js?v=strength-1';

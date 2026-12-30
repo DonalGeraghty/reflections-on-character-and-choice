@@ -1,5 +1,5 @@
 // Generated from the authoritative GitHub README.md via parseManuscript.
-export const revision = "3a425c067dffb560535c4035c9b91a991b2a0452";
+export const revision = "b36abbfd52e9b70600543e3baeb072b97e780f78";
 export default {
   "meta": {
     "title": "Reflections on Character and Choice",
@@ -672,23 +672,27 @@ export default {
           "number": 7,
           "title": "Do not live in the minds of others",
           "slug": "7-do-not-live-in-the-minds-of-others",
-          "phrase": "A conversation can go on long after both people have left.",
+          "phrase": "How much of a life is spent wondering how it appears to others?",
           "blocks": [
             {
               "type": "p",
-              "text": "A sentence spoken in passing can occupy the evening. There is time to hear it again in several tones of voice, each a little less fortunate than the last."
+              "text": "It is natural to wish to be well thought of, particularly by those held in high regard."
             },
             {
               "type": "p",
-              "text": "Perhaps it was scarcely noticed. Perhaps it hurt."
+              "text": "Yet very little may be known of what another person thinks. A familiar doubt can take on someone else's voice and seem all the more convincing for it."
             },
             {
               "type": "p",
-              "text": "An unfair remark may call for an apology. Fair criticism deserves consideration. Both concern something that was actually said."
+              "text": "Was the choice honest? Were others treated fairly? A thoughtful criticism may reveal something that escaped even a sincere examination of conduct."
             },
             {
               "type": "p",
-              "text": "Beyond that lies the curious occupation of trying to overhear a thought that may never have occurred."
+              "text": "There is much to be learnt from the judgement of others. Very little from guessing at it."
+            },
+            {
+              "type": "p",
+              "text": "There is a quiet freedom in allowing another person's opinion to remain unknown."
             }
           ]
         },
