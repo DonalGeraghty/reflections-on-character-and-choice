@@ -22,11 +22,11 @@ A personal, evolving book inspired by Marcus Aurelius's *Meditations*: observati
 - Open every chapter and numbered reflection with one short, memorable blockquote on its own line, with blank lines around it. Preserve suitable existing phrases; do not repeat them verbatim in subsequent prose.
 - Keep the six Guiding Principles unless the author approves a considered change. They orient the reader, rather than replace individual reflections.
 - Update the contents, anchors and cross-references whenever a heading is added, removed, moved, renamed or renumbered. Preserve stable titles where possible.
-- Keep visual elements restrained, purposeful and readable on mobile and in both light and dark mode. Manuscript illustrations live in `assets/illustrations/` with descriptive alt text. Never invent personal scenes for illustration.
+- Keep visual elements restrained, purposeful and readable on mobile and in both light and dark mode. Use descriptive alt text for illustrations; the book's current artwork is managed in the Site. Never invent personal scenes for illustration.
 
 ## Repository and reader
 
-- GitHub contains only the manuscript, manuscript assets, agent instructions and planning notes. GitHub Pages was disabled on 2026-12-29; do not recreate its build, package files or deployment workflow.
+- GitHub contains only the manuscript, agent instructions and planning notes. GitHub Pages was disabled on 2026-12-29; do not recreate its build, package files or deployment workflow.
 - [Reflections](https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site) is the sole hosted reading experience (ChatGPT Site project ID `appgprj_6b33eee296708191867f3963e9f73c35`). Its application code and artwork are managed separately in Sites, not in this repository.
 - Preserve the private audience, URL, icon, established artwork and stateless design. It is an illustrated book, not a productivity app or AI assistant; no custom accounts, database, saved journals, reading history, streaks, analytics or LLM integration.
 - The homepage is the illustrated contents: compact title, motto, Guiding Principles and nine chapter entrances. Chapters open their reflection galleries; each full reflection has a small portrait and simple back/previous/next navigation.
