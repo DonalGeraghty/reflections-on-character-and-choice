@@ -124,7 +124,7 @@ The chapters follow this path, while each reflection remains a reminder that can
   - [2. Turn obstacles into opportunities](#2-turn-obstacles-into-opportunities)
   - [3. Remember how it feels afterwards](#3-remember-how-it-feels-afterwards)
   - [4. Build through progressive overload](#4-build-through-progressive-overload)
-  - [5. Give aerobic fitness a central place](#5-give-aerobic-fitness-a-central-place)
+  - [5. Care for the body that carries you](#5-care-for-the-body-that-carries-you)
   - [6. Arrange training in advance](#6-arrange-training-in-advance)
   - [7. Train beyond comfort](#7-train-beyond-comfort)
 - [Food and Nourishment](#food-and-nourishment)
@@ -1076,16 +1076,25 @@ The useful question is what is being built across weeks and months. A single dem
 There is patience in the word progressive. An increase need not be dramatic to matter, and every session need not surpass the last. The intention is to build steadily, with enough attention to recognise when the next step is earned.
 
 <a id="2-give-aerobic-fitness-a-central-place"></a>
+<a id="5-give-aerobic-fitness-a-central-place"></a>
 
-### 5. Give aerobic fitness a central place
+### 5. Care for the body that carries you
 
-> Train for the life still to be lived.
+> Be gentle with the old machinery of life. It is the only one you will ever inhabit.
 
-Aerobic fitness deserves a central place in training for a long life. VO₂ max measures the greatest rate at which the body can use oxygen during intense exercise. It is a measure of cardiorespiratory fitness, which is strongly associated with longevity. Higher fitness is associated with a lower risk of early death, though no single measurement can promise a long life.
+Your heart was beating before you knew your own name. You can spend an entire day without giving it a thought.
 
-That gives training a purpose beyond appearance or the achievement of a single session. Strength deserves attention; so does the capacity to sustain effort. A longer view of exercise makes room for both.
+When the body serves us well, we seldom consider the independence it affords us. We can take the longer route home, climb a hill on a whim, or explore a city on foot without planning the day around our physical limitations.
 
-A fitness measurement provides a reference point. Use it to inform training, while keeping the wider purpose in view: the capacity to sustain effort and remain active over time.
+The value of exercise extends beyond the satisfaction of a session completed. Cultivating strength and endurance helps preserve our ability to participate in the world as we grow older.
+
+Challenge the body without punishing it. Give it sufficient rest, and do not wait for its capabilities to diminish before recognising their worth.
+
+There will be a last time for many of the things we enjoy, and we may not recognise it when it comes. This is part of growing old. It need not become a source of sorrow, nor an excuse for neglect.
+
+To be able to say yes to a long walk twenty years from now would be a privilege. There is no promise of it.
+
+The years are uncertain. The effort need not be.
 
 <a id="3-arrange-training-in-advance"></a>
 
