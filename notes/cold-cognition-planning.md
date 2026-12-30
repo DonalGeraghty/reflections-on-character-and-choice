@@ -1,9 +1,8 @@
 # Reflections: contextual reading and deferred philosophy
 
-Status: the private ChatGPT Site is published; GitHub Pages is disabled. This note contains historical contextual associations, design decisions and remaining topics. Deferred philosophical topics remain exploratory and are not approved manuscript changes.
-Recorded 2026-12-29. Companion to README.md.
+This companion note records exploratory philosophy and historical website decisions. The manuscript is authoritative; current editorial and publishing instructions live in [AGENTS.md](../AGENTS.md).
 
-## Purpose
+## Philosophical framework
 
 Treat rational self-governance as the overarching philosophy, cold cognition as a practical framework, and reflections as accumulated wisdom to recall before, during and after decisions. Feelings may supply information without deciding our actions. Consider present needs and new evidence rather than obeying earlier intentions blindly.
 
@@ -11,17 +10,29 @@ Seven principles: awareness, delay, precommitment, self-distancing, physiologica
 
 Three stages: prepare before difficulty; govern judgement during it; reflect afterwards. Study informs all three.
 
-## Agreed website direction (current)
+## Deferred philosophical topics
 
-The site is the book itself, with no separate application features. The author approved the book-only design on 2026-12-29. The homepage contains the title and motto, Guiding Principles, and the nine illustrated chapter entrances. Chapter galleries lead to full illustrated reflections, with simple back, previous and next links. Search, situational navigation, Prepare/Pause/Reflect practice screens and supplementary interactive reading aids were retired, along with the previously retired Thought Cabinet. Former deep links may still resolve to the relevant manuscript entry, but there is no separate contextual menu.
+Awareness, delay and self-distancing have been incorporated into the pause reflection. The following ideas remain open for discussion, not approved manuscript changes. Check related passages before extending or adding entries.
 
-- Completely stateless, private, mobile-oriented, no custom accounts, records, scores, streaks, analytics or LLM.
-- Prepare, Pause and Reflect are preserved as philosophy in existing manuscript reflections: **Make decisions in moments of clarity**, **Pause between the event and the judgement**, and **Begin with intention, end with reflection**. The useful prompts were consolidated into their prose; all existing paintings and stable titles are retained.
-- The manuscript is authoritative; site fallback and artwork must be synchronized with every approved change. Do not revive retired features or add significant features without explicit author approval.
+- Awareness: recognising when emotions, stress, fatigue, hunger or other states are influencing judgement.
+- Self-distancing: examine a decision from another person's perspective; ask what advice would be given to someone else.
+- Decision economy: reduce avoidable decisions without claiming willpower is a literal finite resource.
+- Delay: recognise the feeling of urgency and create distance from nonessential impulses; distinguish real urgency from emotional urgency.
+- Rational flexibility: reconcile precommitment with meaningful changes in circumstances and new evidence.
 
-## Archived contextual index (71 numbered reflections as of 2026-12-29)
+Do not turn this into a doctrine of emotion suppression, forced restraint or rigid adherence to earlier plans. Distinguish philosophical proposals from empirical claims and verify attributed quotes and psychological or neuroscience claims before publication.
 
-These primary associations were checked and incorporated into the first Site version on 2026-12-29. Each reflection is represented once below; the Site also has selected secondary associations. This historical mapping is retained for reference and legacy deep links. It is not active navigation and does not need new associations for future additions. Preserve stable manuscript titles and anchors.
+## Website history — 2026-12-29
+
+- The private ChatGPT Site replaced GitHub Pages, whose publishing branch was disabled and source/build files removed. Initial features included quick/guided pause, six situational categories, preparation, evening examination, the full manuscript and reading aids. The Thought Cabinet was subsequently retired.
+- The original Interior Landscape series included ten chapter/situation paintings and 71 unique reflection portraits (themed contact sheets separated into optimized individual 480×600 WebP files).
+- The author approved the book-only design: illustrated contents, Guiding Principles, chapter galleries and full illustrated reflections. Separate practice modes, contextual menus, search and interactive reading aids were retired; legacy links resolve into the book.
+- Manuscript revision `5abd2c3ada32f776c8a2d556ac6bc429b6e186e3` consolidated Prepare, Pause and Reflect into three existing reflections, preserving all 71 titles, anchors and individual artworks at that point.
+- Deployment and content validation succeeded. Signed-in desktop/mobile navigation, runtime GitHub retrieval and bundled fallback still require owner-browser verification.
+
+## Archived contextual index — 2026-12-29
+
+Historical primary associations for the 71 reflections as named on that date. Retained for reference and legacy deep links, not active navigation or a current manuscript inventory. Titles may have changed since; do not maintain new associations here.
 
 ### Judgement (14)
 
@@ -66,48 +77,3 @@ These primary associations were checked and incorporated into the first Site ver
 - I feel guilty about leisure: Let leisure be leisure.
 - I am struggling to switch off: Allow the mind to settle before bed.
 - I want to improve my rest: Keep a consistent sleep schedule; Prepare the environment for rest; Protect sleep through daytime choices.
-
-## Deferred philosophical topics
-
-Awareness, delay and self-distancing have now been incorporated into the pause reflection as part of the book-only consolidation. Other aspects remain open for discussion. Discuss these individually with the author. Check related passages first; extend existing ones rather than create redundant sections where appropriate. These are exploratory ideas, not approved additions:
-
-- Awareness: recognising when emotions, stress, fatigue, hunger or other states are influencing judgement.
-- Self-distancing: examine a decision from another person's perspective; ask what advice would be given to someone else.
-- Decision economy: reduce avoidable decisions without claiming willpower is a literal finite resource.
-- Delay: recognise the feeling of urgency and create distance from nonessential impulses; distinguish real urgency from emotional urgency.
-- Rational flexibility: reconcile precommitment with meaningful changes in circumstances and new evidence.
-
-Do not turn this into a doctrine of emotion suppression, forced restraint or rigid adherence to earlier plans. Distinguish philosophical proposals from empirical claims and verify attributed quotes and psychological or neuroscience claims before publication.
-
-## Implementation checklist
-
-- [x] Define six situational categories and initial mapping of all 71 reflections.
-- [x] Agree on stateless architecture, navigation, Quick/Guided Pause, morning and evening readings, full manuscript and Thought Cabinet.
-- [x] Select visual direction and create the ten original Interior Landscape paintings.
-- [x] Migrate manuscript reading aids and publish the private ChatGPT Site.
-- [x] Remove obsolete GitHub Pages source and workflow; disable GitHub Pages separately.
-- [x] Validate the full manuscript, all 71 primary mappings and Thought Cabinet entries against the bundled content.
-- [ ] Verify the signed-in desktop and mobile reading experience, navigation, live GitHub retrieval and bundled fallback.
-- [x] Retire the separate practice modes, contextual menus, search bar and interactive reading aids; retain legacy links into the book.
-- [ ] Discuss deferred philosophical topics before adding any prose to README.md.
-
-## Historical initial implementation decision (2026-12-29)
-
-- Private ChatGPT Site: https://reflections-on-character-and-choice.donal-james-geraghty.chatgpt.site.
-- Site ID: `appgprj_6b33eee296708191867f3963e9f73c35`.
-- Existing GitHub Pages source/build workflow removed in favour of ChatGPT hosting; the repository retains the manuscript and its literary illustration.
-- Stateless interactive book with Pause (quick/guided five questions), six situational categories, morning preparation, evening examination, full book, and focused reading aids. The Thought Cabinet was removed after the initial release at the author's request. Original artwork: The Interior Landscape, ten chapter/situation paintings and 71 unique portrait reflection paintings. Chapters and their individual reflections use illustrated galleries; the full reflection retains its book-like text with a small portrait. Motto: Prepare with intention. Act with reason. Reflect with honesty.
-- Manuscript retrieval: fetch current public README.md from GitHub, validate its structure, and fall back to the bundled manuscript if retrieval or validation fails. New entries are readable from the manuscript; synchronize the bundled fallback, relevant situational associations, and individual reflection artwork as directed by AGENTS.md.
-- Live browser verification requires owner sign-in; deployment and content validation succeeded. GitHub Pages hosting was separately disabled on 2026-12-29 in the repository settings (publishing branch set to None; GitHub confirmed Pages is disabled).
-
-## Reflection gallery expansion (2026-12-29)
-
-- Create one original 4:5 portrait painting for each reflection, maintaining the chapter's distinct palette and the original Interior Landscape impasto style. The 71 existing paintings were created in thematic contact sheets, separated into optimized individual 480×600 WebP files, and mapped to chapter/reflection routes in the Site's `dist/reflection-art.js`.
-- Maintain the author-approved visual approach: atmospheric symbolism through varied figures, objects and landscapes; no text in paintings, avoid repetitive compositions; title overlays in the gallery and a small portrait beside the individual reflection title.
-- Chapter colours: Time and Purpose — golden horizons; Intention and Habits — ember and steel; Judgement and Inner Freedom — midnight blue; Change and Learning — violet dusk; Character and Relationships — muted rose; Simplicity and Restraint — burnt copper; Effort and Resilience — ochre and olive; Food and Nourishment — earth and amber; Rest and Recovery — quiet indigo.
-- Preserve the original manuscript, existing chapter/situation art, private hosting, and stateless design. For every new reflection, create and map its artwork as part of the existing same-task synchronization workflow. Reuse an existing reflection's own artwork for text revisions, and rekey its route on renaming or moving.
-
-## Book-only consolidation (2026-12-29)
-
-- Manuscript revision: `5abd2c3ada32f776c8a2d556ac6bc429b6e186e3`; three existing reflections expanded, all 71 titles, anchors and individual paintings retained. No duplicate passages added.
-- Site published with the home page as the illustrated contents, no search or application modes. The chapter palettes, 71 individual artworks, Guiding Principles and simple reading navigation are preserved. Legacy situation links resolve to full illustrated readings, not a feature menu.
