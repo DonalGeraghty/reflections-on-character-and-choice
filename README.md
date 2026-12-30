@@ -467,15 +467,17 @@ Even when there is very little choice about what must be done, there is often co
 
 ### 7. Do not live in the minds of others
 
-> A conversation can go on long after both people have left.
+> How much of a life is spent wondering how it appears to others?
 
-A sentence spoken in passing can occupy the evening. There is time to hear it again in several tones of voice, each a little less fortunate than the last.
+It is natural to wish to be well thought of, particularly by those held in high regard.
 
-Perhaps it was scarcely noticed. Perhaps it hurt.
+Yet very little may be known of what another person thinks. A familiar doubt can take on someone else's voice and seem all the more convincing for it.
 
-An unfair remark may call for an apology. Fair criticism deserves consideration. Both concern something that was actually said.
+Was the choice honest? Were others treated fairly? A thoughtful criticism may reveal something that escaped even a sincere examination of conduct.
 
-Beyond that lies the curious occupation of trying to overhear a thought that may never have occurred.
+There is much to be learnt from the judgement of others. Very little from guessing at it.
+
+There is a quiet freedom in allowing another person's opinion to remain unknown.
 
 ### 8. Above the clouds
 
