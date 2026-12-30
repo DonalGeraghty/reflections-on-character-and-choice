@@ -123,7 +123,7 @@ The chapters follow this path, while each reflection remains a reminder that can
   - [1. Endurance is easier when the purpose is clear](#1-endurance-is-easier-when-the-purpose-is-clear)
   - [2. Turn obstacles into opportunities](#2-turn-obstacles-into-opportunities)
   - [3. Remember how it feels afterwards](#3-remember-how-it-feels-afterwards)
-  - [4. Build through progressive overload](#4-build-through-progressive-overload)
+  - [4. Build strength patiently](#4-build-strength-patiently)
   - [5. Care for the body that carries you](#5-care-for-the-body-that-carries-you)
   - [6. Arrange training in advance](#6-arrange-training-in-advance)
   - [7. Train beyond comfort](#7-train-beyond-comfort)
@@ -1064,16 +1064,23 @@ Rest can still be the wiser choice when illness, exhaustion or recovery calls fo
 The feeling before an activity is not always a reliable guide to its value.
 
 <a id="1-build-through-progressive-overload"></a>
+<a id="4-build-through-progressive-overload"></a>
 
-### 4. Build through progressive overload
+### 4. Build strength patiently
 
-> Let the next demand grow from present capacity.
+> Strength is the memory of effort, made flesh.
 
-Use progressive overload as a guiding principle for strength training: gradually increase the demands as capacity develops. It gives each session a place in a longer effort, with progress to work towards and a reason behind the work.
+The body is capable of remarkable change, though it seldom reveals its progress from one day to the next.
 
-The useful question is what is being built across weeks and months. A single demanding session can feel like an achievement, but the longer view deserves attention. What has become possible that was previously beyond reach?
+Much of what becomes possible is built during forgettable afternoons. Efforts that seemed insignificant at the time accumulate into capabilities that once appeared beyond reach.
 
-There is patience in the word progressive. An increase need not be dramatic to matter, and every session need not surpass the last. The intention is to build steadily, with enough attention to recognise when the next step is earned.
+Give the flesh a reason to grow stronger, and allow it the time to respond. Let each new demand follow from what has already been built.
+
+There is little wisdom in trying to become in an afternoon what takes months to construct. The body is indifferent to the impatience of the mind.
+
+Strength deserves to be cultivated while the opportunity remains. The passing years will eventually ask more of the body, even as they begin to take from it.
+
+Not every effort will be remembered. Yet something of those forgotten afternoons may remain in the person who lived them.
 
 <a id="2-give-aerobic-fitness-a-central-place"></a>
 <a id="5-give-aerobic-fitness-a-central-place"></a>
