@@ -993,93 +993,105 @@ Pain calls for a halt. Pride can be as impatient as reluctance.
 <a id="food-and-nutrition"></a>
 ## Food and Nourishment
 
-> Much of a meal is lived after leaving the table.
+> The body asks for sustenance, not judgement.
 
-Pleasure, hunger, comfort and the cost of eating well all have a place in deciding what to eat.
+Every day brings the ordinary obligation of feeding a body that carries a whole life. There is room here for pleasure, care and restraint, and for the imperfect wisdom gathered through experience.
 
 ### 1. Give weight to what has worked
 
-> What was it like to live with that way of eating?
+> Experience has already left its testimony.
 
-Of the diets tried, the low-calorie, low-carbohydrate approach seems to have been the most effective. Meals higher in fat and protein were filling even on fewer calories, and there was less bloating.
+Not every way of eating leaves the body feeling the same. Some arrangements have brought a greater sense of comfort and satisfaction, while others have proved difficult to live with. These differences are worth remembering.
 
-It was possible to eat less without being hungry all the time. That is worth remembering.
+There is a temptation to begin again as though nothing has been learned. A new resolve can seem more promising than the modest knowledge accumulated through ordinary meals. Yet the things that have already worked deserve some authority in the next decision.
 
-An approach that has worked before gives a good starting point. Further experience may yet give reason to change it.
+An earlier experience is not a verdict for all the years ahead. The body changes, circumstances change, and what once worked may no longer be suitable. Still, there is no need to discard a useful understanding simply because it has become familiar.
+
+Remember what has been good for the body without assuming that its needs will always remain the same.
 
 ### 2. Make eating well easier to sustain
 
-> There are many hours between meals.
+> There is little kindness in a discipline that must be endured at every meal.
 
-A plan that repeatedly leaves hunger to be endured asks for an effort that continues long after the meal is over.
+A way of eating belongs to a life that contains work, rest, company and days of uneven energy. It cannot depend upon every morning beginning with the same determination.
 
-How much of the day is spent waiting to eat again?
+A satisfying meal is not a concession made to weakness. Nourishment is itself the purpose of eating. An arrangement that regularly leaves the body hungry or dissatisfied deserves reconsideration, however admirable its intentions once appeared.
 
-Before treating that difficulty as a test of discipline, examine the meals themselves. Which have proved filling, enjoyable and practical to prepare? Give those a regular place at the table.
+The worth of a practice becomes clearer in the ordinary weeks that follow its beginning. There should be room for familiar pleasures, for meals shared with others and for the occasional disruption of a day's plans.
 
-It is easier to keep eating in a way that supports a healthier weight when the meals themselves are a pleasure.
+Build something that can be lived with. The body will require care long after the excitement of a new undertaking has passed.
 
 ### 3. Consider how long pleasure lasts
 
-> Consider the pleasure after it has passed.
+> A brief pleasure is no less a pleasure.
 
-The anticipation of a croissant can last much longer than the pleasure of eating it. An hour or two later the satisfaction may be gone. It may still have been a very good croissant.
+The anticipation of something delicious can occupy the mind for longer than the enjoyment itself. All the attention given to its promise may bear little relation to the quietness that follows once it is gone.
 
-A short pleasure can still be worth choosing. Remember how brief it was when deciding how much to give up for the next one.
+There is nothing wrong with a moment of pleasure. A good meal, a favourite taste or an occasion shared with someone dear may be worth having precisely because life is made of such brief experiences. Their brevity does not diminish their worth.
+
+But a passing desire can ask for more of a day than the pleasure it offers. It is worth recognising the difference between something genuinely enjoyed and the familiar pursuit of another moment like the last.
+
+Let pleasure be enjoyed for what it is. There is no need to ask the next taste to fulfil a promise it was never able to make.
 
 ### 4. Consider the hours after a meal
 
 > Let the hours after the meal inform the choice before it.
 
-The pleasure of the first few bites is easy to remember. An afternoon free of discomfort may pass almost unnoticed.
+The experience of eating extends beyond the table. There are hours still to be lived, perhaps in work, in company or in the simple wish to be at ease within the body.
 
-Physical comfort remains part of the experience once the plate is cleared. A meal can taste good and still leave hours of discomfort.
+Taste is the part of a meal most readily imagined beforehand. Physical comfort is quieter. Its value often becomes apparent only when it is absent. Repeated experiences of discomfort deserve attention, just as the occasions on which the body felt well deserve to be remembered.
 
-When recalling a familiar meal, remember how the body felt afterwards. One of the pleasures of eating well is being free to forget about the meal for the rest of the afternoon.
+A familiar pleasure can remain a genuine pleasure even when other parts of the experience are less welcome. Both belong to the same decision. Neither needs to be denied for the sake of the other.
+
+One of the pleasures of eating well is being free to forget about the meal for the rest of the afternoon.
 
 ### 5. Review what actually happens
 
 > Let experience refine the plan.
 
-A meal can be satisfying every time it is made and still be made very seldom.
+An intention can be reasonable and still prove poorly suited to the circumstances in which it must be practised. The meals envisaged in a moment of resolve may be very different from those that fit the demands of an ordinary week.
 
-Perhaps it asks too much of an ordinary evening. The ingredients bought with such good intentions may regularly go to waste. Looking back over a few weeks, what was eaten in its place?
+Notice where the arrangement has repeatedly become difficult. Perhaps too little time was allowed, or the meal did not satisfy, or the demands of the day were greater than anticipated. These are circumstances to understand rather than evidence of a defective character.
 
-Where the same difficulty keeps returning, consider what would have to change for the meal to find a place in the week. It may be simpler to choose another.
+An honest review allows a plan to change without requiring the purpose behind it to be abandoned. Something useful may only need a different form. Something unhelpful may deserve to be left behind entirely.
+
+There is no merit in repeating an arrangement merely to prove that it can be endured. The next attempt can begin with what the last one taught.
 
 ### 6. Keep an honest record of food
 
-> An unplanned mouthful belongs to the day.
+> Honesty is a means of understanding, not a sentence to be passed.
 
-Memory can leave a day's eating incomplete. The main meals remain clear while a drink, a little sauce or a bite taken in passing slips from the account.
+Memory gives some choices greater prominence than others. A meal may be remembered clearly while the less deliberate moments of eating merge into the rest of the day. An account kept with care can bring those patterns into view.
 
-When counting calories, record the portion at the time, while the quantity is still known. Familiarity with a meal can give a false confidence about how much was eaten.
+The value of a record lies in its ability to reveal what actually happened. There is no reason to make the day appear more disciplined than it was, nor to dwell upon an ordinary departure from intention as though it were a moral failing.
 
-Include what was unplanned as readily as what was intended. The entry most tempting to leave out may tell the most about where the day departed from the plan.
+A record is necessarily incomplete. A number cannot describe the pleasure of a meal shared in good company, the demands of a difficult day or the changing needs of the body. These things belong to an honest understanding too.
 
-The figures will be estimates. The account can still be honest.
+Where keeping a record helps, let it inform the next choice. When it ceases to serve understanding, there is little reason to give it authority. The purpose was always to care for a life, not to judge it by a ledger.
 
 ### 7. Decide meals while the mind is relaxed
 
-> There is a small kindness in leaving a little light for later.
+> There is a small kindness in leaving a little light for your future self.
 
-Once dinner is overdue, it can be hard to think much beyond the first mouthful. Whatever is nearest has a considerable advantage.
+Some evenings arrive with little of the energy that seemed plentiful in the morning. The simplest responsibilities can feel heavier when the day has already asked a great deal.
 
-Earlier in the day there was time to remember which meals were enjoyed, how much was enough and how the evening felt afterwards. Choose a meal then, settle the portion and have what it needs in the house.
+Those hours deserve consideration while the mind is still at ease. A meal thought of in advance, with what is needed already at hand, can spare a weary mind one more decision. An ordinary need has been remembered before it became urgent.
 
-A familiar meal, its preparation and quantities already known, leaves very little to settle at the end of a long day. Hunger can be answered without asking it to decide everything.
+The arrangement is not a promise that the day will unfold as expected. There may be a reason to eat something different, to share a meal unexpectedly or to choose a simpler alternative. The intention is to provide for the body, not to bind it to a decision made in other circumstances.
+
+Preparation need not be an exercise in control. Sometimes it is simply an act of care for the person who will return at the end of the day.
 
 ### 8. Shop with a plan
 
-> Let the list carry the intention into the shop.
+> Bring home what will sustain the days ahead.
 
-A small basket can hold a surprising number of decisions made in haste. A habit of visiting the nearest shop whenever a meal is due leaves the question of what to eat open again and again.
+The act of providing food for a home is easily reduced to an errand. Yet much of the ease with which the coming days can be lived begins with these unremarkable choices.
 
-A shopping list begins with the meals for the days ahead and a look at what is already in the house. Much of the choosing can be done before anything is offered for sale.
+There is value in considering what will actually be enjoyed, prepared and shared. The promise of abundance can be attractive, but food brought home without a purpose may become another thing to be forgotten. What is bought deserves to be used with care.
 
-A larger shop can mean fewer hurried visits and a better price for the food actually needed. Food bought cheaply and thrown away has made a poor saving.
+Provision asks for a sense of proportion. The resources available to a household have other purposes, as does the time spent preparing its meals. Nourishment and [the budget](#1-begin-with-a-budget) meet in the thoughtful provision of food. Enough good food, chosen thoughtfully, can leave room for both nourishment and the rest of life.
 
-Appetite and [the budget](#1-begin-with-a-budget) have a common interest in bringing home food that will be eaten with pleasure.
+A well-provided home need not be an abundant one. There is a simple dignity in having what is needed, and in making good use of what is there.
 
 ---
 

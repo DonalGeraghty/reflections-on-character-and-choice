@@ -2,6 +2,8 @@
 
 ## Revision summary
 
+**Reconciliation note:** The eight Food and Nourishment reflections were subsequently rewritten on `main` and retained in the reconciled manuscript. The chapter-specific summary and proposed wording below document the earlier editorial review, not the final nourishment text.
+
 The [revised manuscript](README.md) is in [3a425c0](https://github.com/DonalGeraghty/reflections-on-character-and-choice/commit/3a425c067dffb560535c4035c9b91a991b2a0452). The [reader source](https://github.com/DonalGeraghty/reflections-on-character-and-choice/commit/5d30a13824d23635b35878b54e203f7f007ccd28) uses that same edition. The review below records the earlier [manuscript at 988900d](https://github.com/DonalGeraghty/reflections-on-character-and-choice/blob/988900dc498f1eebf6808fc1bc14539e53547c2a/README.md). Its line numbers, excerpts, counts and priority ratings describe that earlier text. The linked reflection headings lead to the corresponding revised passages. The proposed wording below remains a record of options considered.
 
 **65 reflections revised, six retained in full.** All 71 titles, the sequence of nine chapters, the six Guiding Principles and every painting remain in place. The revised book retains 45 reflection openings word for word. The others chiefly repeated the title, shifted into personal address, overstated the argument or needed a clearer relationship to a source. The reflection text is about 39% shorter, counting openings and the former tables but excluding headings, credits and introductory material. The largest cuts were repeated conclusions, instructional lists and summaries that retold an observation already clear in the prose.
