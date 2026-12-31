@@ -52,9 +52,9 @@ For approved website-only changes, follow the same compare, edit, validate, comm
 
 ## Illustration direction
 
-Preserve the ten original Interior Landscape artworks, existing individual reflection portraits and six illustrated Guiding Principles. Extend the series with original symbolic, richly textured impasto oil paintings: varied figures, objects and landscapes; no text in paintings, no literal repetitive illustrations.
+Preserve the ten original Interior Landscape artworks and six illustrated Guiding Principles. The revised individual reflection portraits use restrained semi-abstract, faceted oil painting: recognizable symbolic forms emerge from broad, fractured impasto planes and darkness. Preserve each reflection’s distinct subject, colour family and composition; avoid photographic realism, total nonrepresentational abstraction, excessive colour and repeated motifs. The approved Volition and Acceptance cover paintings in `artwork/print/cover/` establish the visual direction. No text in paintings.
 
-- Reflection portraits: 4:5, darker lower area for title overlays, optimized WebP (480×600 baseline), lazy-loaded in galleries; store in `dist/assets/reflections/<chapter-slug>/`.
+- Reflection portraits: 4:5, darker lower area for title overlays, optimized WebP (480×600 baseline), lazy-loaded in galleries; store in `dist/assets/reflections/<chapter-slug>/`. Retain higher-resolution print masters (same paths and filenames) under `artwork/print/reflections/<chapter-slug>/`. For new or revised portraits, save both versions; use the print masters for the illustrated print edition.
 - Chapter palettes: Time and Purpose — gold/ochre/charcoal; Intention and Habits — ember/steel; Judgement and Inner Freedom — midnight blue/slate; Change and Learning — violet dusk; Character and Relationships — muted rose/plum; Simplicity and Restraint — burnt copper; Effort and Resilience — ochre/olive; Food and Nourishment — earth/amber; Rest and Recovery — quiet indigo.
 - Guiding Principles: preserve six landscape paintings alongside text and related-reflection links, mapped by theme title in `dist/principle-art.js`, stored as 600×400 WebP in `dist/assets/principles/`. Rekey when an approved title changes.
 
