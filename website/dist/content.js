@@ -1,5 +1,5 @@
 // Generated from the authoritative GitHub README.md via parseManuscript.
-export const revision = "b36abbfd52e9b70600543e3baeb072b97e780f78";
+export const revision = "388cf9d98083937d0149c29791c9a9360fa25175";
 export default {
   "meta": {
     "title": "Reflections on Character and Choice",
@@ -1585,25 +1585,29 @@ export default {
     {
       "title": "Food and Nourishment",
       "slug": "food-and-nourishment",
-      "phrase": "Much of a meal is lived after leaving the table.",
+      "phrase": "The body asks for sustenance, not judgement.",
       "reflections": [
         {
           "number": 1,
           "title": "Give weight to what has worked",
           "slug": "1-give-weight-to-what-has-worked",
-          "phrase": "What was it like to live with that way of eating?",
+          "phrase": "Experience has already left its testimony.",
           "blocks": [
             {
               "type": "p",
-              "text": "Of the diets tried, the low-calorie, low-carbohydrate approach seems to have been the most effective. Meals higher in fat and protein were filling even on fewer calories, and there was less bloating."
+              "text": "Not every way of eating leaves the body feeling the same. Some arrangements have brought a greater sense of comfort and satisfaction, while others have proved difficult to live with. These differences are worth remembering."
             },
             {
               "type": "p",
-              "text": "It was possible to eat less without being hungry all the time. That is worth remembering."
+              "text": "There is a temptation to begin again as though nothing has been learned. A new resolve can seem more promising than the modest knowledge accumulated through ordinary meals. Yet the things that have already worked deserve some authority in the next decision."
             },
             {
               "type": "p",
-              "text": "An approach that has worked before gives a good starting point. Further experience may yet give reason to change it."
+              "text": "An earlier experience is not a verdict for all the years ahead. The body changes, circumstances change, and what once worked may no longer be suitable. Still, there is no need to discard a useful understanding simply because it has become familiar."
+            },
+            {
+              "type": "p",
+              "text": "Remember what has been good for the body without assuming that its needs will always remain the same."
             }
           ]
         },
@@ -1611,23 +1615,23 @@ export default {
           "number": 2,
           "title": "Make eating well easier to sustain",
           "slug": "2-make-eating-well-easier-to-sustain",
-          "phrase": "There are many hours between meals.",
+          "phrase": "There is little kindness in a discipline that must be endured at every meal.",
           "blocks": [
             {
               "type": "p",
-              "text": "A plan that repeatedly leaves hunger to be endured asks for an effort that continues long after the meal is over."
+              "text": "A way of eating belongs to a life that contains work, rest, company and days of uneven energy. It cannot depend upon every morning beginning with the same determination."
             },
             {
               "type": "p",
-              "text": "How much of the day is spent waiting to eat again?"
+              "text": "A satisfying meal is not a concession made to weakness. Nourishment is itself the purpose of eating. An arrangement that regularly leaves the body hungry or dissatisfied deserves reconsideration, however admirable its intentions once appeared."
             },
             {
               "type": "p",
-              "text": "Before treating that difficulty as a test of discipline, examine the meals themselves. Which have proved filling, enjoyable and practical to prepare? Give those a regular place at the table."
+              "text": "The worth of a practice becomes clearer in the ordinary weeks that follow its beginning. There should be room for familiar pleasures, for meals shared with others and for the occasional disruption of a day's plans."
             },
             {
               "type": "p",
-              "text": "It is easier to keep eating in a way that supports a healthier weight when the meals themselves are a pleasure."
+              "text": "Build something that can be lived with. The body will require care long after the excitement of a new undertaking has passed."
             }
           ]
         },
@@ -1635,15 +1639,23 @@ export default {
           "number": 3,
           "title": "Consider how long pleasure lasts",
           "slug": "3-consider-how-long-pleasure-lasts",
-          "phrase": "Consider the pleasure after it has passed.",
+          "phrase": "A brief pleasure is no less a pleasure.",
           "blocks": [
             {
               "type": "p",
-              "text": "The anticipation of a croissant can last much longer than the pleasure of eating it. An hour or two later the satisfaction may be gone. It may still have been a very good croissant."
+              "text": "The anticipation of something delicious can occupy the mind for longer than the enjoyment itself. All the attention given to its promise may bear little relation to the quietness that follows once it is gone."
             },
             {
               "type": "p",
-              "text": "A short pleasure can still be worth choosing. Remember how brief it was when deciding how much to give up for the next one."
+              "text": "There is nothing wrong with a moment of pleasure. A good meal, a favourite taste or an occasion shared with someone dear may be worth having precisely because life is made of such brief experiences. Their brevity does not diminish their worth."
+            },
+            {
+              "type": "p",
+              "text": "But a passing desire can ask for more of a day than the pleasure it offers. It is worth recognising the difference between something genuinely enjoyed and the familiar pursuit of another moment like the last."
+            },
+            {
+              "type": "p",
+              "text": "Let pleasure be enjoyed for what it is. There is no need to ask the next taste to fulfil a promise it was never able to make."
             }
           ]
         },
@@ -1655,15 +1667,19 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "The pleasure of the first few bites is easy to remember. An afternoon free of discomfort may pass almost unnoticed."
+              "text": "The experience of eating extends beyond the table. There are hours still to be lived, perhaps in work, in company or in the simple wish to be at ease within the body."
             },
             {
               "type": "p",
-              "text": "Physical comfort remains part of the experience once the plate is cleared. A meal can taste good and still leave hours of discomfort."
+              "text": "Taste is the part of a meal most readily imagined beforehand. Physical comfort is quieter. Its value often becomes apparent only when it is absent. Repeated experiences of discomfort deserve attention, just as the occasions on which the body felt well deserve to be remembered."
             },
             {
               "type": "p",
-              "text": "When recalling a familiar meal, remember how the body felt afterwards. One of the pleasures of eating well is being free to forget about the meal for the rest of the afternoon."
+              "text": "A familiar pleasure can remain a genuine pleasure even when other parts of the experience are less welcome. Both belong to the same decision. Neither needs to be denied for the sake of the other."
+            },
+            {
+              "type": "p",
+              "text": "One of the pleasures of eating well is being free to forget about the meal for the rest of the afternoon."
             }
           ]
         },
@@ -1675,15 +1691,19 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "A meal can be satisfying every time it is made and still be made very seldom."
+              "text": "An intention can be reasonable and still prove poorly suited to the circumstances in which it must be practised. The meals envisaged in a moment of resolve may be very different from those that fit the demands of an ordinary week."
             },
             {
               "type": "p",
-              "text": "Perhaps it asks too much of an ordinary evening. The ingredients bought with such good intentions may regularly go to waste. Looking back over a few weeks, what was eaten in its place?"
+              "text": "Notice where the arrangement has repeatedly become difficult. Perhaps too little time was allowed, or the meal did not satisfy, or the demands of the day were greater than anticipated. These are circumstances to understand rather than evidence of a defective character."
             },
             {
               "type": "p",
-              "text": "Where the same difficulty keeps returning, consider what would have to change for the meal to find a place in the week. It may be simpler to choose another."
+              "text": "An honest review allows a plan to change without requiring the purpose behind it to be abandoned. Something useful may only need a different form. Something unhelpful may deserve to be left behind entirely."
+            },
+            {
+              "type": "p",
+              "text": "There is no merit in repeating an arrangement merely to prove that it can be endured. The next attempt can begin with what the last one taught."
             }
           ]
         },
@@ -1691,23 +1711,23 @@ export default {
           "number": 6,
           "title": "Keep an honest record of food",
           "slug": "6-keep-an-honest-record-of-food",
-          "phrase": "An unplanned mouthful belongs to the day.",
+          "phrase": "Honesty is a means of understanding, not a sentence to be passed.",
           "blocks": [
             {
               "type": "p",
-              "text": "Memory can leave a day's eating incomplete. The main meals remain clear while a drink, a little sauce or a bite taken in passing slips from the account."
+              "text": "Memory gives some choices greater prominence than others. A meal may be remembered clearly while the less deliberate moments of eating merge into the rest of the day. An account kept with care can bring those patterns into view."
             },
             {
               "type": "p",
-              "text": "When counting calories, record the portion at the time, while the quantity is still known. Familiarity with a meal can give a false confidence about how much was eaten."
+              "text": "The value of a record lies in its ability to reveal what actually happened. There is no reason to make the day appear more disciplined than it was, nor to dwell upon an ordinary departure from intention as though it were a moral failing."
             },
             {
               "type": "p",
-              "text": "Include what was unplanned as readily as what was intended. The entry most tempting to leave out may tell the most about where the day departed from the plan."
+              "text": "A record is necessarily incomplete. A number cannot describe the pleasure of a meal shared in good company, the demands of a difficult day or the changing needs of the body. These things belong to an honest understanding too."
             },
             {
               "type": "p",
-              "text": "The figures will be estimates. The account can still be honest."
+              "text": "Where keeping a record helps, let it inform the next choice. When it ceases to serve understanding, there is little reason to give it authority. The purpose was always to care for a life, not to judge it by a ledger."
             }
           ]
         },
@@ -1715,19 +1735,23 @@ export default {
           "number": 7,
           "title": "Decide meals while the mind is relaxed",
           "slug": "7-decide-meals-while-the-mind-is-relaxed",
-          "phrase": "There is a small kindness in leaving a little light for later.",
+          "phrase": "There is a small kindness in leaving a little light for your future self.",
           "blocks": [
             {
               "type": "p",
-              "text": "Once dinner is overdue, it can be hard to think much beyond the first mouthful. Whatever is nearest has a considerable advantage."
+              "text": "Some evenings arrive with little of the energy that seemed plentiful in the morning. The simplest responsibilities can feel heavier when the day has already asked a great deal."
             },
             {
               "type": "p",
-              "text": "Earlier in the day there was time to remember which meals were enjoyed, how much was enough and how the evening felt afterwards. Choose a meal then, settle the portion and have what it needs in the house."
+              "text": "Those hours deserve consideration while the mind is still at ease. A meal thought of in advance, with what is needed already at hand, can spare a weary mind one more decision. An ordinary need has been remembered before it became urgent."
             },
             {
               "type": "p",
-              "text": "A familiar meal, its preparation and quantities already known, leaves very little to settle at the end of a long day. Hunger can be answered without asking it to decide everything."
+              "text": "The arrangement is not a promise that the day will unfold as expected. There may be a reason to eat something different, to share a meal unexpectedly or to choose a simpler alternative. The intention is to provide for the body, not to bind it to a decision made in other circumstances."
+            },
+            {
+              "type": "p",
+              "text": "Preparation need not be an exercise in control. Sometimes it is simply an act of care for the person who will return at the end of the day."
             }
           ]
         },
@@ -1735,23 +1759,23 @@ export default {
           "number": 8,
           "title": "Shop with a plan",
           "slug": "8-shop-with-a-plan",
-          "phrase": "Let the list carry the intention into the shop.",
+          "phrase": "Bring home what will sustain the days ahead.",
           "blocks": [
             {
               "type": "p",
-              "text": "A small basket can hold a surprising number of decisions made in haste. A habit of visiting the nearest shop whenever a meal is due leaves the question of what to eat open again and again."
+              "text": "The act of providing food for a home is easily reduced to an errand. Yet much of the ease with which the coming days can be lived begins with these unremarkable choices."
             },
             {
               "type": "p",
-              "text": "A shopping list begins with the meals for the days ahead and a look at what is already in the house. Much of the choosing can be done before anything is offered for sale."
+              "text": "There is value in considering what will actually be enjoyed, prepared and shared. The promise of abundance can be attractive, but food brought home without a purpose may become another thing to be forgotten. What is bought deserves to be used with care."
             },
             {
               "type": "p",
-              "text": "A larger shop can mean fewer hurried visits and a better price for the food actually needed. Food bought cheaply and thrown away has made a poor saving."
+              "text": "Provision asks for a sense of proportion. The resources available to a household have other purposes, as does the time spent preparing its meals. Nourishment and [the budget](#1-begin-with-a-budget) meet in the thoughtful provision of food. Enough good food, chosen thoughtfully, can leave room for both nourishment and the rest of life."
             },
             {
               "type": "p",
-              "text": "Appetite and [the budget](#1-begin-with-a-budget) have a common interest in bringing home food that will be eaten with pleasure."
+              "text": "A well-provided home need not be an abundant one. There is a simple dignity in having what is needed, and in making good use of what is there."
             }
           ]
         }
