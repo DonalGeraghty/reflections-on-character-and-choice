@@ -1913,21 +1913,29 @@ export default {
     {
       "title": "Food and Nourishment",
       "slug": "food-and-nourishment",
-      "phrase": "Let nourishment serve the life you wish to live.",
+      "phrase": "The body asks for sustenance, not judgement.",
       "reflections": [
         {
           "number": 1,
           "title": "Give weight to what has worked",
           "slug": "1-give-weight-to-what-has-worked",
-          "phrase": "Give weight to what has worked.",
+          "phrase": "Experience has already left its testimony.",
           "blocks": [
             {
               "type": "p",
-              "text": "Of the diets tried, the low-calorie, low-carbohydrate approach seems to have been the most effective. Meals higher in fat and protein were filling even on fewer calories, and there was less bloating. These observations provide a useful starting point for deciding how to eat."
+              "text": "Not every way of eating leaves the body feeling the same. Some arrangements have brought a greater sense of comfort and satisfaction, while others have proved difficult to live with. These differences are worth remembering."
             },
             {
               "type": "p",
-              "text": "Remember what made it effective: fewer calories did not mean constant hunger, and meals left a greater sense of comfort. Those qualities deserve weight when choosing an approach again. Keep them as a starting point, with room to revise the details as experience grows."
+              "text": "There is a temptation to begin again as though nothing has been learned. A new resolve can seem more promising than the modest knowledge accumulated through ordinary meals. Yet the things that have already worked deserve some authority in the next decision."
+            },
+            {
+              "type": "p",
+              "text": "An earlier experience is not a verdict for all the years ahead. The body changes, circumstances change, and what once worked may no longer be suitable. Still, there is no need to discard a useful understanding simply because it has become familiar."
+            },
+            {
+              "type": "p",
+              "text": "Remember what has been good for the body without assuming that its needs will always remain the same."
             }
           ]
         },
@@ -1935,19 +1943,23 @@ export default {
           "number": 2,
           "title": "Make eating well easier to sustain",
           "slug": "2-make-eating-well-easier-to-sustain",
-          "phrase": "Make the useful choice easier to repeat.",
+          "phrase": "There is little kindness in a discipline that must be endured at every meal.",
           "blocks": [
             {
               "type": "p",
-              "text": "Make eating well easier to sustain. Meals that leave a feeling of fullness can support the intention to eat fewer calories. The experience of feeling satisfied on meals higher in fat and protein deserves attention when planning what to eat."
+              "text": "A way of eating belongs to a life that contains work, rest, company and days of uneven energy. It cannot depend upon every morning beginning with the same determination."
             },
             {
               "type": "p",
-              "text": "A plan that repeatedly leaves hunger to be endured asks for effort at every meal and between meals. Before treating that difficulty as a test of discipline, examine the meals themselves. Which have proved filling, enjoyable and practical to prepare?"
+              "text": "A satisfying meal is not a concession made to weakness. Nourishment is itself the purpose of eating. An arrangement that regularly leaves the body hungry or dissatisfied deserves reconsideration, however admirable its intentions once appeared."
             },
             {
               "type": "p",
-              "text": "Give those meals a regular place in the plan. A useful discovery deserves to become part of the routine, so that following through asks less of willpower each day."
+              "text": "The worth of a practice becomes clearer in the ordinary weeks that follow its beginning. There should be room for familiar pleasures, for meals shared with others and for the occasional disruption of a day's plans."
+            },
+            {
+              "type": "p",
+              "text": "Build something that can be lived with. The body will require care long after the excitement of a new undertaking has passed."
             }
           ]
         },
@@ -1955,19 +1967,23 @@ export default {
           "number": 3,
           "title": "Consider how long pleasure lasts",
           "slug": "3-consider-how-long-pleasure-lasts",
-          "phrase": "Consider the pleasure after it has passed.",
+          "phrase": "A brief pleasure is no less a pleasure.",
           "blocks": [
             {
               "type": "p",
-              "text": "Consider the duration of a pleasure while deciding how much importance to give it. Sweets, cookies, croissants and pizza have been enjoyable in the moment, with the satisfaction gone an hour or two later. Remember that experience while anticipating the next occasion."
+              "text": "The anticipation of something delicious can occupy the mind for longer than the enjoyment itself. All the attention given to its promise may bear little relation to the quietness that follows once it is gone."
             },
             {
               "type": "p",
-              "text": "Anticipation can make a brief enjoyment seem more significant than it feels afterwards. The imagined taste is easy to attend to; the familiar experience of its passing can be overlooked. Remember both before deciding."
+              "text": "There is nothing wrong with a moment of pleasure. A good meal, a favourite taste or an occasion shared with someone dear may be worth having precisely because life is made of such brief experiences. Their brevity does not diminish their worth."
             },
             {
               "type": "p",
-              "text": "A short pleasure can still be worth choosing. Give it its proper proportion alongside the fullness, comfort and longer-term intentions that also matter. Enjoyment need not be denied, and its duration need not be forgotten."
+              "text": "But a passing desire can ask for more of a day than the pleasure it offers. It is worth recognising the difference between something genuinely enjoyed and the familiar pursuit of another moment like the last."
+            },
+            {
+              "type": "p",
+              "text": "Let pleasure be enjoyed for what it is. There is no need to ask the next taste to fulfil a promise it was never able to make."
             }
           ]
         },
@@ -1979,19 +1995,19 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "Give the hours after a meal some consideration. Physical comfort remains part of the experience once the plate is cleared. A meal can taste good and still leave discomfort worth noticing."
+              "text": "The experience of eating extends beyond the table. There are hours still to be lived, perhaps in work, in company or in the simple wish to be at ease within the body."
             },
             {
               "type": "p",
-              "text": "Less bloating was one of the benefits noticed while eating fewer carbohydrates. That matters in its own right. Comfort need not be overlooked simply because it is less immediate than the pleasure of the first few bites."
+              "text": "Taste is the part of a meal most readily imagined beforehand. Physical comfort is quieter. Its value often becomes apparent only when it is absent. Repeated experiences of discomfort deserve attention, just as the occasions on which the body felt well deserve to be remembered."
             },
             {
               "type": "p",
-              "text": "When choosing a familiar food, recall how the body felt afterwards. Notice any recurring discomfort and which meals left a greater sense of ease. Bring that knowledge into the next choice."
+              "text": "A familiar pleasure can remain a genuine pleasure even when other parts of the experience are less welcome. Both belong to the same decision. Neither needs to be denied for the sake of the other."
             },
             {
               "type": "p",
-              "text": "**A question before choosing:** *Will this still feel worthwhile after the meal is over?*"
+              "text": "One of the pleasures of eating well is being free to forget about the meal for the rest of the afternoon."
             }
           ]
         },
@@ -2003,15 +2019,19 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "Review the way of eating against what actually happens. An intention to follow a diet says little about whether its meals are satisfying, its preparation is practical or its demands can be sustained. Those questions become clearer through attention to ordinary days."
+              "text": "An intention can be reasonable and still prove poorly suited to the circumstances in which it must be practised. The meals envisaged in a moment of resolve may be very different from those that fit the demands of an ordinary week."
             },
             {
               "type": "p",
-              "text": "Look for patterns. Which meals leave a lasting sense of fullness? Which are enjoyable but soon forgotten? Which parts of the routine repeatedly become difficult? A recurring problem deserves a change to the plan rather than another identical resolution to follow it more faithfully."
+              "text": "Notice where the arrangement has repeatedly become difficult. Perhaps too little time was allowed, or the meal did not satisfy, or the demands of the day were greater than anticipated. These are circumstances to understand rather than evidence of a defective character."
             },
             {
               "type": "p",
-              "text": "Keep what proves useful and revise what does not. An earlier success is information to work with, and a difficulty is something to examine. The purpose of reviewing the diet is to make the next choices better informed."
+              "text": "An honest review allows a plan to change without requiring the purpose behind it to be abandoned. Something useful may only need a different form. Something unhelpful may deserve to be left behind entirely."
+            },
+            {
+              "type": "p",
+              "text": "There is no merit in repeating an arrangement merely to prove that it can be endured. The next attempt can begin with what the last one taught."
             }
           ]
         },
@@ -2019,23 +2039,23 @@ export default {
           "number": 6,
           "title": "Keep an honest record of food",
           "slug": "6-keep-an-honest-record-of-food",
-          "phrase": "Keep an honest record of food.",
+          "phrase": "Honesty is a means of understanding, not a sentence to be passed.",
           "blocks": [
             {
               "type": "p",
-              "text": "Memory can leave a day's eating incomplete: the main meals remain clear while drinks, snacks, sauces and small bites receive less attention. Their size does not remove them from the total."
+              "text": "Memory gives some choices greater prominence than others. A meal may be remembered clearly while the less deliberate moments of eating merge into the rest of the day. An account kept with care can bring those patterns into view."
             },
             {
               "type": "p",
-              "text": "For the calorie-tracking approach, record everything consumed and account for its calories. Make the entry at the time, while the food and portion are clear. A familiar meal still deserves an accurate quantity; familiarity alone does not settle how much was eaten."
+              "text": "The value of a record lies in its ability to reveal what actually happened. There is no reason to make the day appear more disciplined than it was, nor to dwell upon an ordinary departure from intention as though it were a moral failing."
             },
             {
               "type": "p",
-              "text": "Include what was unplanned as readily as what was intended. A snack does not become less relevant because it was inconvenient to acknowledge. The record should describe the day that happened, including the choices that may need closer attention."
+              "text": "A record is necessarily incomplete. A number cannot describe the pleasure of a meal shared in good company, the demands of a difficult day or the changing needs of the body. These things belong to an honest understanding too."
             },
             {
               "type": "p",
-              "text": "Calorie figures remain estimates. Care and consistency can still make the account useful for reviewing intake and deciding what to adjust. Give those decisions something more concrete than the impression of having eaten very little."
+              "text": "Where keeping a record helps, let it inform the next choice. When it ceases to serve understanding, there is little reason to give it authority. The purpose was always to care for a life, not to judge it by a ledger."
             }
           ]
         },
@@ -2047,19 +2067,19 @@ export default {
           "blocks": [
             {
               "type": "p",
-              "text": "Make the decisions about food while the mind is relaxed. Choose the meals, settle the portions and buy what is needed before dinner becomes an immediate concern. Prepare ahead where possible. When the evening arrives, the food should be there and the decision already made."
+              "text": "Some evenings arrive with little of the energy that seemed plentiful in the morning. The simplest responsibilities can feel heavier when the day has already asked a great deal."
             },
             {
               "type": "p",
-              "text": "Remove avoidable choices from the moment of hunger. A meal ready to prepare or reheat allows an earlier intention to carry through without another search for what to eat. Familiar meals, with their portions and calories already worked out, can make this arrangement easier to repeat."
+              "text": "Those hours deserve consideration while the mind is still at ease. A meal thought of in advance, with what is needed already at hand, can spare a weary mind one more decision. An ordinary need has been remembered before it became urgent."
             },
             {
               "type": "p",
-              "text": "Prepare for the evening that goes differently. A healthy frozen meal kept ready in the freezer provides an alternative when there is no time to cook. A late finish then requires a meal to be heated, with the choice already settled during a calmer moment."
+              "text": "The arrangement is not a promise that the day will unfold as expected. There may be a reason to eat something different, to share a meal unexpectedly or to choose a simpler alternative. The intention is to provide for the body, not to bind it to a decision made in other circumstances."
             },
             {
               "type": "p",
-              "text": "Review the arrangement when there is time to think. Replace meals that are unsatisfying or impractical, replenish the alternative and make the next day's choices easier to follow. Give the system enough preparation that dinner can become a straightforward part of the day."
+              "text": "Preparation need not be an exercise in control. Sometimes it is simply an act of care for the person who will return at the end of the day."
             }
           ]
         },
@@ -2067,27 +2087,23 @@ export default {
           "number": 8,
           "title": "Shop with a plan",
           "slug": "8-shop-with-a-plan",
-          "phrase": "Let the list carry the intention into the shop.",
+          "phrase": "Bring home what will sustain the days ahead.",
           "blocks": [
             {
               "type": "p",
-              "text": "Give food shopping the same intention as eating. Repeated trips to a convenience shop leave the question of what to buy open again and again, often when time is short or a meal is already needed. A small basket can still contain purchases made on impulse, with little thought for the meals that follow."
+              "text": "The act of providing food for a home is easily reduced to an errand. Yet much of the ease with which the coming days can be lived begins with these unremarkable choices."
             },
             {
               "type": "p",
-              "text": "Prefer a considered shop at a larger supermarket where the planned foods cost less. Decide the meals first, check what is already at home and make a list of what is missing. Give each item a purpose in the coming days. The shopping then serves a plan made while there was time to think."
+              "text": "There is value in considering what will actually be enjoyed, prepared and shared. The promise of abundance can be attractive, but food brought home without a purpose may become another thing to be forgotten. What is bought deserves to be used with care."
             },
             {
               "type": "p",
-              "text": "Compare the cost of the quantities actually needed. A larger shop is useful when it provides better value and food that will be eaten. Buying extra simply because it appears cheap adds little if it is later wasted. Let the list and the meal plan guide the amount brought home."
+              "text": "Provision asks for a sense of proportion. The resources available to a household have other purposes, as does the time spent preparing its meals. Nourishment and [the budget](#1-begin-with-a-budget) meet in the thoughtful provision of food. Enough good food, chosen thoughtfully, can leave room for both nourishment and the rest of life."
             },
             {
               "type": "p",
-              "text": "Bring the intentions for health and [the budget](#1-begin-with-a-budget) into the same decision. Choose the ingredients for satisfying meals, account for their cost and have them available before hunger makes convenience the main consideration. Fewer unplanned trips mean fewer occasions to decide the whole meal among whatever happens to catch attention."
-            },
-            {
-              "type": "p",
-              "text": "A small shop can still fill a genuine gap. Keep it specific: buy what is missing, then return to the arrangement already chosen. Make the regular shop thoughtful enough that everyday eating can be straightforward."
+              "text": "A well-provided home need not be an abundant one. There is a simple dignity in having what is needed, and in making good use of what is there."
             }
           ]
         }
